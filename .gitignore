@@ -1,0 +1,10 @@
+# Secrets - NEVER commit private keys or credentials
+.env
+.env.*
+*.key
+*.pem
+*keypair*
+*wallet*.json
+credentials
+*secret*
+*.muse-github-snapshot-sync.json
